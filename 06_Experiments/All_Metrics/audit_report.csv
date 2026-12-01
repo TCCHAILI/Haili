@@ -1,0 +1,25 @@
+check,passed,detail
+formal_validation_auroc_recomputable,True,recomputed=0.99083254
+formal_validation_case_brier_recomputable,True,recomputed=0.03602837
+formal_probability_version_consistent,True,isotonic
+validation_candidate_id_unique,True,17451
+validation_all_score_versions_present,True,"['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+validation_score_formal_matches_selected,True,isotonic
+test_candidate_id_unique,True,17609
+test_all_score_versions_present,True,"['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+test_score_formal_matches_selected,True,isotonic
+reserve_candidate_id_unique,True,17522
+reserve_all_score_versions_present,True,"['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+reserve_score_formal_matches_selected,True,isotonic
+ood_candidate_id_unique,True,19554
+ood_all_score_versions_present,True,"['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+ood_score_formal_matches_selected,True,isotonic
+ablation_17_configs,True,17
+w_o_Coverage4_reported_nonzero,True,0.9829127460325424
+olivares_CD_FLS_included,True,"['Algebraic RMSE', 'Sampson', 'ODR RMSE', 'Radial RMSE', 'Median abs residual', 'Robust p90', 'Taubin', 'Olivares A', 'Olivares B', 'Olivares C', 'Olivares D', 'Olivares4+Logistic', 'Olivares C+D FLS', 'Distance-only RF (control)', 'HAILI-Core12']"
+raw_distances_not_labelled_probability,True,44
+no_score_version_mixing_in_T4,True,12
+t3_has_score_version_and_definition,True,72
+all_27000_case_ids_exported,True,27000
+train_calibration_no_case_overlap,True,case-grouped split from original table
+historical_partitions_disclosed,True,"TEST/RESERVE/Patchy described as previously inspected, not blind confirmation"

@@ -1,0 +1,5 @@
+split,method,issue,logistic_coefficient,physical_direction,logistic_adapted_auroc,raw_oriented_auroc_formal,action
+validation,Algebraic RMSE,logistic_reversed_vs_physics,0.16700001465256153,-1.0,0.3622102211696343,0.6377897788303657,Table I reports raw physical-direction AUROC; logistic value retained separately
+test,Algebraic RMSE,logistic_reversed_vs_physics,0.16700001465256153,-1.0,0.3577880944961569,0.642211905503843,Table I reports raw physical-direction AUROC; logistic value retained separately
+reserve,Algebraic RMSE,logistic_reversed_vs_physics,0.16700001465256153,-1.0,0.3668111711755571,0.6331888288244428,Table I reports raw physical-direction AUROC; logistic value retained separately
+ood,Algebraic RMSE,logistic_reversed_vs_physics,0.16700001465256153,-1.0,0.3557974188635323,0.6442025811364677,Table I reports raw physical-direction AUROC; logistic value retained separately

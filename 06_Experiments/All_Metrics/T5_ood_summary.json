@@ -1,0 +1,11 @@
+{
+  "historical_partitions": "TEST/RESERVE/Patchy OOD were inspected in earlier studies; descriptive only, not blind confirmation",
+  "raw_val_auroc": 0.9909420466907493,
+  "raw_test_auroc": 0.9912060949191384,
+  "raw_ood_auroc": 0.9672792779942603,
+  "raw_ood_auroc_drop_vs_val": 0.02366276869648898,
+  "ood_true_reliable_rate": 0.2274726398690805,
+  "ood_isotonic_unique_probabilities": 88,
+  "ood_isotonic_prob_at_zero_fraction": 0.6722409737138182,
+  "ood_isotonic_tie_fraction": 0.9954996420169786
+}

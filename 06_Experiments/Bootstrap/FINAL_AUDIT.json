@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "T2_group_brier_deltas_positive",
+      "passed": true,
+      "detail": [
+        {
+          "config": "full",
+          "delta_vs_full_ablation_rf": 0.0
+        },
+        {
+          "config": "w/o Coverage4",
+          "delta_vs_full_ablation_rf": 0.010157786965978
+        },
+        {
+          "config": "w/o Distance2",
+          "delta_vs_full_ablation_rf": 0.0007369208781316
+        },
+        {
+          "config": "w/o Geometry2",
+          "delta_vs_full_ablation_rf": 0.0015879152076045
+        },
+        {
+          "config": "w/o Residual4",
+          "delta_vs_full_ablation_rf": 0.0099804286122157
+        }
+      ]
+    },
+    {
+      "check": "T2_bootstrap_5000",
+      "passed": true,
+      "detail": 5000
+    },
+    {
+      "check": "T6_all_fit_attempts_24000",
+      "passed": true,
+      "detail": [
+        {
+          "fitter": "ALG-SVD",
+          "fit_attempts": 24000,
+          "valid_rate": 0.651625
+        },
+        {
+          "fitter": "CTEF",
+          "fit_attempts": 24000,
+          "valid_rate": 0.999625
+        },
+        {
+          "fitter": "Cauchy",
+          "fit_attempts": 24000,
+          "valid_rate": 0.6470416666666666
+        },
+        {
+          "fitter": "Huber",
+          "fit_attempts": 24000,
+          "valid_rate": 0.54825
+        },
+        {
+          "fitter": "LS",
+          "fit_attempts": 24000,
+          "valid_rate": 0.5156666666666667
+        },
+        {
+          "fitter": "MVEE",
+          "fit_attempts": 24000,
+          "valid_rate": 1.0
+        },
+        {
+          "fitter": "ODR-MLE",
+          "fit_attempts": 24000,
+          "valid_rate": 0.9437083333333334
+        },
+        {
+          "fitter": "RANSAC-GEO",
+          "fit_attempts": 24000,
+          "valid_rate": 0.9988333333333334
+        },
+        {
+          "fitter": "Ridge",
+          "fit_attempts": 24000,
+          "valid_rate": 0.999875
+        }
+      ]
+    },
+    {
+      "check": "T1_algebraic_uses_physical_raw_auroc",
+      "passed": true,
+      "detail": [
+        {
+          "split": "validation",
+          "formal_table1_auroc": 0.6377897788303657,
+          "logistic_adapted_auroc": 0.3622102211696343
+        },
+        {
+          "split": "test",
+          "formal_table1_auroc": 0.642211905503843,
+          "logistic_adapted_auroc": 0.3577880944961569
+        },
+        {
+          "split": "reserve",
+          "formal_table1_auroc": 0.6331888288244428,
+          "logistic_adapted_auroc": 0.3668111711755571
+        },
+        {
+          "split": "ood",
+          "formal_table1_auroc": 0.6442025811364677,
+          "logistic_adapted_auroc": 0.3557974188635323
+        }
+      ]
+    },
+    {
+      "check": "config_manifest_mode_consistent",
+      "passed": true,
+      "detail": "full/full"
+    },
+    {
+      "check": "full_source_model_cache_present",
+      "passed": true,
+      "detail": "source_code + models + feature_cache"
+    },
+    {
+      "check": "T4_isotonic_raw_paired_ci_present",
+      "passed": true,
+      "detail": "T4_isotonic_vs_raw_paired_brier.csv"
+    }
+  ]
+}

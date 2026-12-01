@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "max_abs_diff": {
+    "raw": 4.440892098500626e-16,
+    "sigmoid": 9.43689570931383e-16,
+    "isotonic": 9.947598300641403e-14
+  },
+  "feature_order": [
+    "res_rmse",
+    "res_median_abs",
+    "res_p90_abs",
+    "res_tail_ratio",
+    "center_offset_ratio",
+    "axis_ratio_fit",
+    "dir_resultant",
+    "dir_isotropy",
+    "dir_pair_cos_p90",
+    "dir_nn_angle_p90",
+    "odr_rmse",
+    "radial_rmse"
+  ],
+  "feature_order_consistent": true,
+  "n_checked": 3000
+}

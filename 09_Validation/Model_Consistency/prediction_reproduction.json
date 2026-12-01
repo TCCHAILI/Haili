@@ -1,0 +1,11 @@
+{
+  "split": "VALIDATION",
+  "n_cases": 5,
+  "n_candidates": 41,
+  "max_abs_diff": {
+    "raw": 3.3306690738754696e-16,
+    "sigmoid": 2.220446049250313e-16,
+    "isotonic": 1.1102230246251565e-16
+  },
+  "passed": true
+}

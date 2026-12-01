@@ -1,0 +1,43 @@
+{
+  "odr_validation_passed": true,
+  "odr_solver_version": "hard-case-bisection-v2",
+  "q_spd_ok_fraction": 1.0,
+  "q_symmetric_ok_fraction": 1.0,
+  "center_shape_ok_fraction": 1.0,
+  "odr_radial_different_fraction": 1.0,
+  "nonfinite_formal_features": 0,
+  "illegal_q_returns_nan": true,
+  "rotation_translation_max_abs_diff": 5.324061302935945e-06,
+  "rotation_translation_max_tolerance_ratio": 0.018910214601471624,
+  "rotation_translation_abs_tolerances": {
+    "res_rmse": 1e-07,
+    "res_median_abs": 1e-07,
+    "res_p90_abs": 1e-07,
+    "res_tail_ratio": 1e-07,
+    "center_offset_ratio": 1e-07,
+    "axis_ratio_fit": 1e-07,
+    "dir_resultant": 1e-07,
+    "dir_isotropy": 1e-07,
+    "dir_pair_cos_p90": 1e-07,
+    "dir_nn_angle_p90": 0.0001,
+    "odr_rmse": 1e-07,
+    "radial_rmse": 1e-07
+  },
+  "rotation_translation_rel_tolerances": {
+    "res_rmse": 0.0,
+    "res_median_abs": 0.0,
+    "res_p90_abs": 0.0,
+    "res_tail_ratio": 0.0001,
+    "center_offset_ratio": 0.0,
+    "axis_ratio_fit": 1e-06,
+    "dir_resultant": 0.0,
+    "dir_isotropy": 0.0,
+    "dir_pair_cos_p90": 0.0,
+    "dir_nn_angle_p90": 0.0,
+    "odr_rmse": 0.0,
+    "radial_rmse": 0.0
+  },
+  "rotation_translation_passed": true,
+  "feature_order_locked": true,
+  "passed": true
+}

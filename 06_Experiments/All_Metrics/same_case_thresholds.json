@@ -1,0 +1,8 @@
+{
+  "low_residual_unreliable": {
+    "feature": "alg_rmse",
+    "source_split": "TRAIN",
+    "reliable_candidate_median": 0.0216876032925479,
+    "uses_validation_labels": false
+  }
+}

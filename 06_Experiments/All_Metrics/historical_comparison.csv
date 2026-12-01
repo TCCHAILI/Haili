@@ -1,0 +1,12 @@
+table,item,historical,new,delta,reason
+T4,validation/raw/auroc,0.9909420466907491,0.9909420466907491,0.0,ODR-corrected features require full retraining; frozen RF params unchanged
+T4,validation/raw/case_brier,0.0362153631065666,0.0362153631065666,0.0,ODR-corrected ODR feature + retraining
+T4,validation/sigmoid/auroc,0.9909420466907491,0.9909420466907491,0.0,ODR-corrected features require full retraining; frozen RF params unchanged
+T4,validation/sigmoid/case_brier,0.037901154691461,0.037901154691461,0.0,ODR-corrected ODR feature + retraining
+T4,validation/isotonic/auroc,0.9908325358559734,0.9908325358559734,0.0,ODR-corrected features require full retraining; frozen RF params unchanged
+T4,validation/isotonic/case_brier,0.0360283667000118,0.0360283667000118,0.0,ODR-corrected ODR feature + retraining
+T2-group,full/auroc,0.990942586651722,0.990942586651722,0.0,ODR-corrected features + independent ablation retraining
+T2-group,w/o Residual4/auroc,0.9855154794121792,0.985515479412179,-2.220446049250313e-16,ODR-corrected features + independent ablation retraining
+T2-group,w/o Geometry2/auroc,0.9901858178494576,0.9901858178494576,0.0,ODR-corrected features + independent ablation retraining
+T2-group,w/o Coverage4/auroc,0.9829127460325422,0.9829127460325424,2.220446049250313e-16,ODR-corrected features + independent ablation retraining
+T2-group,w/o Distance2/auroc,0.9904069588658272,0.9904069588658272,0.0,ODR-corrected features + independent ablation retraining

@@ -1,0 +1,5 @@
+method,physical_direction,train_auc_physical,chosen_direction,direction_flipped_on_train,note,logistic_meta
+Algebraic RMSE,-1.0,0.6378756215234564,-1.0,False,direction determined on TRAIN only; no VALIDATION/OOD-driven flip,
+Sampson,-1.0,0.9163428207325715,-1.0,False,direction determined on TRAIN only; no VALIDATION/OOD-driven flip,
+ODR RMSE,-1.0,0.8817041443125995,-1.0,False,direction determined on TRAIN only; no VALIDATION/OOD-driven flip,
+Radial RMSE,-1.0,0.9031570047496562,-1.0,False,direction determined on TRAIN only; no VALIDATION/OOD-driven flip,

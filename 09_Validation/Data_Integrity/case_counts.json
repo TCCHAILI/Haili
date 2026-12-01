@@ -1,0 +1,14 @@
+{
+  "cases": {
+    "train": 14400,
+    "calibration": 2400,
+    "validation": 2400,
+    "test": 2400,
+    "reserve_unused": 2400,
+    "ood": 3000
+  },
+  "candidates_id": 175311,
+  "candidates_ood": 19554,
+  "total_cases": 27000,
+  "quick": false
+}

@@ -1,0 +1,46 @@
+{
+  "root_cause": "Logistic learned a positive coefficient for algebraic RMSE, increasing score with larger residual",
+  "decision": "Table I reports physical-direction raw AUROC; logistic AUROC remains available but is not the formal classical score",
+  "affected_rows": [
+    {
+      "split": "validation",
+      "method": "Algebraic RMSE",
+      "issue": "logistic_reversed_vs_physics",
+      "logistic_coefficient": 0.16700001465256153,
+      "physical_direction": -1.0,
+      "logistic_adapted_auroc": 0.3622102211696343,
+      "raw_oriented_auroc_formal": 0.6377897788303657,
+      "action": "Table I reports raw physical-direction AUROC; logistic value retained separately"
+    },
+    {
+      "split": "test",
+      "method": "Algebraic RMSE",
+      "issue": "logistic_reversed_vs_physics",
+      "logistic_coefficient": 0.16700001465256153,
+      "physical_direction": -1.0,
+      "logistic_adapted_auroc": 0.3577880944961569,
+      "raw_oriented_auroc_formal": 0.642211905503843,
+      "action": "Table I reports raw physical-direction AUROC; logistic value retained separately"
+    },
+    {
+      "split": "reserve",
+      "method": "Algebraic RMSE",
+      "issue": "logistic_reversed_vs_physics",
+      "logistic_coefficient": 0.16700001465256153,
+      "physical_direction": -1.0,
+      "logistic_adapted_auroc": 0.3668111711755571,
+      "raw_oriented_auroc_formal": 0.6331888288244428,
+      "action": "Table I reports raw physical-direction AUROC; logistic value retained separately"
+    },
+    {
+      "split": "ood",
+      "method": "Algebraic RMSE",
+      "issue": "logistic_reversed_vs_physics",
+      "logistic_coefficient": 0.16700001465256153,
+      "physical_direction": -1.0,
+      "logistic_adapted_auroc": 0.3557974188635323,
+      "raw_oriented_auroc_formal": 0.6442025811364677,
+      "action": "Table I reports raw physical-direction AUROC; logistic value retained separately"
+    }
+  ]
+}

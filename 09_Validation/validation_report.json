@@ -1,0 +1,101 @@
+{
+  "status": "COMPLETE",
+  "checks": [
+    {
+      "check": "file_index_exists",
+      "passed": true,
+      "detail": "D:\\大挑\\论文初稿\\HAILI_Core12_Complete_Archive_20261127_212026\\FILE_INDEX.csv"
+    },
+    {
+      "check": "sha256_matches_file_index",
+      "passed": true,
+      "detail": "checked=54318 bad=0"
+    },
+    {
+      "check": "raw_data_exists",
+      "passed": true,
+      "detail": "D:\\大挑\\论文初稿\\HAILI_Core12_Complete_Archive_20261127_212026\\01_Raw_Data\\extracted\\20261124_102052_a65391"
+    },
+    {
+      "check": "id_cases_24000",
+      "passed": true,
+      "detail": "24000"
+    },
+    {
+      "check": "ood_cases_3000",
+      "passed": true,
+      "detail": "3000"
+    },
+    {
+      "check": "split_case_counts",
+      "passed": true,
+      "detail": "{'calibration': 2400, 'reserve_unused': 2400, 'test': 2400, 'train': 14400, 'validation': 2400}"
+    },
+    {
+      "check": "core12_feature_order",
+      "passed": true,
+      "detail": "['res_rmse', 'res_median_abs', 'res_p90_abs', 'res_tail_ratio', 'center_offset_ratio', 'axis_ratio_fit', 'dir_resultant', 'dir_isotropy', 'dir_pair_cos_p90', 'dir_nn_angle_p90', 'odr_rmse', 'radial_rmse']"
+    },
+    {
+      "check": "rf_loads_and_predicts_12d",
+      "passed": true,
+      "detail": "[0.6001858048269662, 0.6001858048269662]"
+    },
+    {
+      "check": "sigmoid_loads",
+      "passed": true,
+      "detail": "CalibratedClassifierCV"
+    },
+    {
+      "check": "isotonic_loads",
+      "passed": true,
+      "detail": "IsotonicRegression"
+    },
+    {
+      "check": "VALIDATION_prediction_columns",
+      "passed": true,
+      "detail": "17451"
+    },
+    {
+      "check": "VALIDATION_score_formal_matches",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "TEST_prediction_columns",
+      "passed": true,
+      "detail": "17609"
+    },
+    {
+      "check": "TEST_score_formal_matches",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "RESERVE_prediction_columns",
+      "passed": true,
+      "detail": "17522"
+    },
+    {
+      "check": "RESERVE_score_formal_matches",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "OOD_prediction_columns",
+      "passed": true,
+      "detail": "19554"
+    },
+    {
+      "check": "OOD_score_formal_matches",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "key_metrics_present",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "root": "D:\\大挑\\论文初稿\\HAILI_Core12_Complete_Archive_20261127_212026"
+}

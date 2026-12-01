@@ -1,0 +1,2 @@
+zip_testzip=None
+zip_path=d:\大挑\论文初稿\HAILI_Core12_Complete_Archive_20261127_212026.zip

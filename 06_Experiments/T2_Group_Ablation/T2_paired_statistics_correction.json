@@ -1,0 +1,118 @@
+{
+  "root_cause": "old code used (y-p) instead of (y-p)^2 for Brier; bootstrap reps were capped at 1000",
+  "corrected_reps": 5000,
+  "comparisons": [
+    {
+      "config": "w/o axis_ratio_fit",
+      "old_delta": 0.0007021133557799,
+      "corrected_delta": 0.000416138222385272,
+      "corrected_ci_lo": 7.918175522088327e-05,
+      "corrected_ci_hi": 0.0007690791837827567
+    },
+    {
+      "config": "w/o center_offset_ratio",
+      "old_delta": -0.000219861103077,
+      "corrected_delta": 0.0010256858422748461,
+      "corrected_ci_lo": 0.0005649300295247122,
+      "corrected_ci_hi": 0.0015005837360697876
+    },
+    {
+      "config": "w/o Coverage4",
+      "old_delta": -0.0023603405924724,
+      "corrected_delta": 0.010157786965978017,
+      "corrected_ci_lo": 0.008616035571423401,
+      "corrected_ci_hi": 0.011747119888959028
+    },
+    {
+      "config": "w/o dir_isotropy",
+      "old_delta": 0.0001317485751506,
+      "corrected_delta": 0.0004240009128974593,
+      "corrected_ci_lo": 8.416664568642769e-05,
+      "corrected_ci_hi": 0.0007629661369684777
+    },
+    {
+      "config": "w/o dir_nn_angle_p90",
+      "old_delta": 0.000445403101561,
+      "corrected_delta": 0.00012647532585791874,
+      "corrected_ci_lo": -0.00014786818779736777,
+      "corrected_ci_hi": 0.0004070679510271304
+    },
+    {
+      "config": "w/o dir_pair_cos_p90",
+      "old_delta": 0.0001170233510847,
+      "corrected_delta": 0.0010772800276527886,
+      "corrected_ci_lo": 0.0006528571692592369,
+      "corrected_ci_hi": 0.0015157384266333302
+    },
+    {
+      "config": "w/o dir_resultant",
+      "old_delta": 0.0007025027426238,
+      "corrected_delta": 0.0003719288990093566,
+      "corrected_ci_lo": 2.4931107095918284e-05,
+      "corrected_ci_hi": 0.000725741658724145
+    },
+    {
+      "config": "w/o Distance2",
+      "old_delta": -0.0007453165777388,
+      "corrected_delta": 0.0007369208781316588,
+      "corrected_ci_lo": 0.0001819606576887366,
+      "corrected_ci_hi": 0.0013203546111452149
+    },
+    {
+      "config": "w/o Geometry2",
+      "old_delta": 2.9521189563442723e-05,
+      "corrected_delta": 0.0015879152076045103,
+      "corrected_ci_lo": 0.0010107308841955929,
+      "corrected_ci_hi": 0.0021769115743408784
+    },
+    {
+      "config": "w/o odr_rmse",
+      "old_delta": 3.983437024394492e-05,
+      "corrected_delta": 0.00020512306556298013,
+      "corrected_ci_lo": -0.0001296961008658077,
+      "corrected_ci_hi": 0.000539664296223235
+    },
+    {
+      "config": "w/o radial_rmse",
+      "old_delta": 4.960608520483852e-06,
+      "corrected_delta": 0.00020028404089701853,
+      "corrected_ci_lo": -0.00020125563069645387,
+      "corrected_ci_hi": 0.0006118188258298293
+    },
+    {
+      "config": "w/o res_median_abs",
+      "old_delta": 0.0008204389232659,
+      "corrected_delta": 7.234832098934027e-05,
+      "corrected_ci_lo": -0.000278647228269528,
+      "corrected_ci_hi": 0.0004457644703358096
+    },
+    {
+      "config": "w/o res_p90_abs",
+      "old_delta": 0.0003364941555727,
+      "corrected_delta": 0.0002949284406058976,
+      "corrected_ci_lo": 1.2450517554739362e-05,
+      "corrected_ci_hi": 0.000578502861332518
+    },
+    {
+      "config": "w/o res_rmse",
+      "old_delta": -9.478047119660606e-05,
+      "corrected_delta": 9.419450633594632e-05,
+      "corrected_ci_lo": -0.00016095365814907243,
+      "corrected_ci_hi": 0.00035530211849376476
+    },
+    {
+      "config": "w/o res_tail_ratio",
+      "old_delta": 0.0005999715393448,
+      "corrected_delta": 0.00020434591732328028,
+      "corrected_ci_lo": -0.00019537484305493901,
+      "corrected_ci_hi": 0.0005843043894449208
+    },
+    {
+      "config": "w/o Residual4",
+      "old_delta": -0.0015006132994138,
+      "corrected_delta": 0.009980428612215783,
+      "corrected_ci_lo": 0.008571671583530996,
+      "corrected_ci_hi": 0.011412604591207793
+    }
+  ]
+}

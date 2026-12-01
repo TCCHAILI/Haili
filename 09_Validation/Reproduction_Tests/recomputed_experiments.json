@@ -1,0 +1,50 @@
+{
+  "status": "COMPLETE",
+  "checks": [
+    {
+      "check": "VALIDATION_formal_metrics_match",
+      "passed": true,
+      "detail": "{'auroc': 0.9908325358559734, 'case_brier': 0.03602836670001184}"
+    },
+    {
+      "check": "TEST_formal_metrics_match",
+      "passed": true,
+      "detail": "{'auroc': 0.9910580985343758, 'case_brier': 0.035516229663850776}"
+    },
+    {
+      "check": "RESERVE_formal_metrics_match",
+      "passed": true,
+      "detail": "{'auroc': 0.9916864647886734, 'case_brier': 0.03418796831686085}"
+    },
+    {
+      "check": "OOD_formal_metrics_match",
+      "passed": true,
+      "detail": "{'auroc': 0.9521328207525334, 'case_brier': 0.10814122002504473}"
+    },
+    {
+      "check": "T2_w/o Residual4_brier_delta_match",
+      "passed": true,
+      "detail": "{'recomputed': 0.009980428612215783, 'ci': [0.008471463583287195, 0.011387577118290563]}"
+    },
+    {
+      "check": "T2_w/o Geometry2_brier_delta_match",
+      "passed": true,
+      "detail": "{'recomputed': 0.0015879152076045103, 'ci': [0.0009431698450043525, 0.002176442592909513]}"
+    },
+    {
+      "check": "T2_w/o Coverage4_brier_delta_match",
+      "passed": true,
+      "detail": "{'recomputed': 0.010157786965978017, 'ci': [0.008588634210120598, 0.011637576391207806]}"
+    },
+    {
+      "check": "T2_w/o Distance2_brier_delta_match",
+      "passed": true,
+      "detail": "{'recomputed': 0.0007369208781316588, 'ci': [0.00015545125271787457, 0.0011956584312221652]}"
+    },
+    {
+      "check": "T3_validation_all_win_rate_match",
+      "passed": true,
+      "detail": "{'recomputed': 0.9681375568875569}"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+method,column,physical_direction,direction,train_auc_physical,flipped
+Algebraic RMSE,alg_rmse,-1.0,-1.0,0.6378756215234564,False
+Sampson,sampson_rmse,-1.0,-1.0,0.9163428207325715,False
+ODR RMSE,odr_rmse,-1.0,-1.0,0.8817041443125995,False
+Radial RMSE,radial_rmse,-1.0,-1.0,0.9031570047496562,False
+Median abs residual,res_median_abs,-1.0,-1.0,0.6824505333863673,False
+Robust p90,robust_p90,-1.0,-1.0,0.6608165005608729,False
+Taubin,taubin_rmse_raw,-1.0,-1.0,0.9163428207325715,False
+Olivares A,olivares_A,1.0,1.0,0.5069666861755778,False
+Olivares B,olivares_B,-1.0,-1.0,0.5196143243608801,False
+Olivares C,olivares_C,1.0,-1.0,0.2841154690709421,True
+Olivares D,olivares_D,1.0,-1.0,0.2829367592208913,True

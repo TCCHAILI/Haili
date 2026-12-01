@@ -1,0 +1,56 @@
+{
+  "hardware": "Windows-11-10.0.26200-SP0",
+  "cpu_count": 18,
+  "n_sample_cases": 16,
+  "repeats": 3,
+  "note": "case_load is one-time per case; other entries are per-candidate incremental costs",
+  "residual4": {
+    "median_ms": 0.1337002031505108,
+    "q25_ms": 0.11990009807050228,
+    "q75_ms": 0.21279999054968357,
+    "n_measurements": 363
+  },
+  "geometry2": {
+    "median_ms": 0.06650015711784363,
+    "q25_ms": 0.05929986946284771,
+    "q75_ms": 0.09644986130297184,
+    "n_measurements": 363
+  },
+  "coverage4": {
+    "median_ms": 0.8137999102473259,
+    "q25_ms": 0.6356998346745968,
+    "q75_ms": 1.3882999774068594,
+    "n_measurements": 363
+  },
+  "odr": {
+    "median_ms": 1.8710996955633163,
+    "q25_ms": 1.6251499764621258,
+    "q75_ms": 2.2606998682022095,
+    "n_measurements": 363
+  },
+  "radial": {
+    "median_ms": 0.0800001434981823,
+    "q25_ms": 0.06939982995390892,
+    "q75_ms": 0.10750000365078449,
+    "n_measurements": 363
+  },
+  "full_feature": {
+    "median_ms": 3.1738998368382454,
+    "q25_ms": 2.6328000240027905,
+    "q75_ms": 4.122949903830886,
+    "n_measurements": 363
+  },
+  "rf_inference_ms_per_candidate": {
+    "median_ms": 12.54181111127966,
+    "q25_ms": 10.31279645810303,
+    "q75_ms": 15.90909166002853,
+    "n_measurements": 48
+  },
+  "case_load_ms": {
+    "median_ms": 0.95365010201931,
+    "q25_ms": 0.9190499549731612,
+    "q75_ms": 1.6392746474593878,
+    "n_measurements": 48
+  },
+  "end_to_end_ms_per_candidate": 15.715710948117906
+}

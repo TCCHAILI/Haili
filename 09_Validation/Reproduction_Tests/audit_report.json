@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "formal_validation_auroc_recomputable",
+      "passed": true,
+      "detail": "recomputed=0.99083254"
+    },
+    {
+      "check": "formal_validation_case_brier_recomputable",
+      "passed": true,
+      "detail": "recomputed=0.03602837"
+    },
+    {
+      "check": "formal_probability_version_consistent",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "validation_candidate_id_unique",
+      "passed": true,
+      "detail": "17451"
+    },
+    {
+      "check": "validation_all_score_versions_present",
+      "passed": true,
+      "detail": "['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+    },
+    {
+      "check": "validation_score_formal_matches_selected",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "test_candidate_id_unique",
+      "passed": true,
+      "detail": "17609"
+    },
+    {
+      "check": "test_all_score_versions_present",
+      "passed": true,
+      "detail": "['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+    },
+    {
+      "check": "test_score_formal_matches_selected",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "reserve_candidate_id_unique",
+      "passed": true,
+      "detail": "17522"
+    },
+    {
+      "check": "reserve_all_score_versions_present",
+      "passed": true,
+      "detail": "['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+    },
+    {
+      "check": "reserve_score_formal_matches_selected",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "ood_candidate_id_unique",
+      "passed": true,
+      "detail": "19554"
+    },
+    {
+      "check": "ood_all_score_versions_present",
+      "passed": true,
+      "detail": "['case_id', 'candidate_id', 'case_index', 'fitter', 'split', 'reliable_label', 'score_version', 'score_raw', 'score_sigmoid', 'score_isotonic', 'score_formal']"
+    },
+    {
+      "check": "ood_score_formal_matches_selected",
+      "passed": true,
+      "detail": "isotonic"
+    },
+    {
+      "check": "ablation_17_configs",
+      "passed": true,
+      "detail": "17"
+    },
+    {
+      "check": "w_o_Coverage4_reported_nonzero",
+      "passed": true,
+      "detail": "0.9829127460325424"
+    },
+    {
+      "check": "olivares_CD_FLS_included",
+      "passed": true,
+      "detail": "['Algebraic RMSE', 'Sampson', 'ODR RMSE', 'Radial RMSE', 'Median abs residual', 'Robust p90', 'Taubin', 'Olivares A', 'Olivares B', 'Olivares C', 'Olivares D', 'Olivares4+Logistic', 'Olivares C+D FLS', 'Distance-only RF (control)', 'HAILI-Core12']"
+    },
+    {
+      "check": "raw_distances_not_labelled_probability",
+      "passed": true,
+      "detail": "44"
+    },
+    {
+      "check": "no_score_version_mixing_in_T4",
+      "passed": true,
+      "detail": "12"
+    },
+    {
+      "check": "t3_has_score_version_and_definition",
+      "passed": true,
+      "detail": "72"
+    },
+    {
+      "check": "all_27000_case_ids_exported",
+      "passed": true,
+      "detail": "27000"
+    },
+    {
+      "check": "train_calibration_no_case_overlap",
+      "passed": true,
+      "detail": "case-grouped split from original table"
+    },
+    {
+      "check": "historical_partitions_disclosed",
+      "passed": true,
+      "detail": "TEST/RESERVE/Patchy described as previously inspected, not blind confirmation"
+    }
+  ]
+}

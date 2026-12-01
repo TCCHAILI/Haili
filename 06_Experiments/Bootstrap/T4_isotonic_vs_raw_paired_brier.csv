@@ -1,0 +1,2 @@
+comparison,delta,ci_lo,ci_hi,n_cases,bootstrap_reps,seed,definition
+isotonic - raw,-0.00018699640655477456,-0.000489462840235456,0.00011570563408706006,2400,5000,20261126,case-mean Brier(isotonic) - case-mean Brier(raw); negative means isotonic better

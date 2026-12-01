@@ -1,0 +1,77 @@
+{
+  "Algebraic RMSE": {
+    "coefficients": [
+      0.16700001465256153
+    ],
+    "train_auc": 0.36212437847654366
+  },
+  "Sampson": {
+    "coefficients": [
+      -23.399273267403082
+    ],
+    "train_auc": 0.9163428207325716
+  },
+  "ODR RMSE": {
+    "coefficients": [
+      -2.7109170954421917
+    ],
+    "train_auc": 0.8817041443125996
+  },
+  "Radial RMSE": {
+    "coefficients": [
+      -4.953327548223238
+    ],
+    "train_auc": 0.9031570047496562
+  },
+  "Median abs residual": {
+    "coefficients": [
+      -3.077238415523123
+    ],
+    "train_auc": 0.6824505333863673
+  },
+  "Robust p90": {
+    "coefficients": [
+      -0.02694184581279556
+    ],
+    "train_auc": 0.660816500560873
+  },
+  "Taubin": {
+    "coefficients": [
+      -23.399273267403082
+    ],
+    "train_auc": 0.9163428207325716
+  },
+  "Olivares A": {
+    "coefficients": [
+      0.02093059378276751
+    ],
+    "train_auc": 0.5069666861755778
+  },
+  "Olivares B": {
+    "coefficients": [
+      -0.049268511382820734
+    ],
+    "train_auc": 0.5196143243608801
+  },
+  "Olivares C": {
+    "coefficients": [
+      -1.1289150240383337
+    ],
+    "train_auc": 0.7158845309290579
+  },
+  "Olivares D": {
+    "coefficients": [
+      -1.5418689748056693
+    ],
+    "train_auc": 0.7170632407791088
+  },
+  "Olivares4+Logistic": {
+    "coefficients": [
+      0.03464539468894779,
+      0.0003647813495648855,
+      -1.2873590597565034,
+      0.48385103739381535
+    ],
+    "train_auc": 0.71532903872951
+  }
+}

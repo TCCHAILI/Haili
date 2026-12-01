@@ -1,0 +1,5 @@
+{
+  "full_ablation_rf": "200 trees (quick mode uses 30), internal reference only",
+  "formal_haili": "750 trees, separate main model; never mixed in feature contributions",
+  "n_configs": 17
+}

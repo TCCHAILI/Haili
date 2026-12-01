@@ -1,0 +1,78 @@
+{
+  "root_cause": "old denominator was the eligible-candidate count for that fitter, not the 24000 fit attempts",
+  "corrected_denominator": "number of fitter entries in ID/fits/*.npz",
+  "comparisons": [
+    {
+      "fitter": "ALG-SVD",
+      "fit_attempts": 24000,
+      "numerically_valid": 15639,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.651625,
+      "share_of_eligible_candidates": 0.089207180382292
+    },
+    {
+      "fitter": "CTEF",
+      "fit_attempts": 24000,
+      "numerically_valid": 23991,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.999625,
+      "share_of_eligible_candidates": 0.1368482297174735
+    },
+    {
+      "fitter": "Cauchy",
+      "fit_attempts": 24000,
+      "numerically_valid": 15529,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.6470416666666666,
+      "share_of_eligible_candidates": 0.0885797240332894
+    },
+    {
+      "fitter": "Huber",
+      "fit_attempts": 24000,
+      "numerically_valid": 13158,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.54825,
+      "share_of_eligible_candidates": 0.075055187637969
+    },
+    {
+      "fitter": "LS",
+      "fit_attempts": 24000,
+      "numerically_valid": 12376,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.5156666666666667,
+      "share_of_eligible_candidates": 0.0705945434114231
+    },
+    {
+      "fitter": "MVEE",
+      "fit_attempts": 24000,
+      "numerically_valid": 24000,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 1.0,
+      "share_of_eligible_candidates": 0.1368995670551192
+    },
+    {
+      "fitter": "ODR-MLE",
+      "fit_attempts": 24000,
+      "numerically_valid": 22649,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.9437083333333334,
+      "share_of_eligible_candidates": 0.1291932622596414
+    },
+    {
+      "fitter": "RANSAC-GEO",
+      "fit_attempts": 24000,
+      "numerically_valid": 23972,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.9988333333333334,
+      "share_of_eligible_candidates": 0.1367398508935549
+    },
+    {
+      "fitter": "Ridge",
+      "fit_attempts": 24000,
+      "numerically_valid": 23997,
+      "old_valid_rate": 1.0,
+      "corrected_valid_rate": 0.999875,
+      "share_of_eligible_candidates": 0.1368824546092373
+    }
+  ]
+}

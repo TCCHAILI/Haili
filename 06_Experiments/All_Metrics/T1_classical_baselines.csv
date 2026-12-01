@@ -1,0 +1,45 @@
+split,method,family,score_version,direction,physical_direction,direction_flipped_on_train,auroc,case_win_rate,tie_rate,n_cases,brier
+validation,Algebraic RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6377897788303657,0.4665570540570541,0.0,1430,not_reported
+validation,Sampson,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9135249802414781,0.9514851814851815,0.0,1430,not_reported
+validation,ODR RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.8794903221984922,0.707874902874903,0.0,1430,not_reported
+validation,Radial RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.900932401907855,0.8055477855477854,0.0,1430,not_reported
+validation,Median abs residual,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.682989277401008,0.795309274059274,0.0,1430,not_reported
+validation,Robust p90,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6595729518861836,0.6978556166056167,0.0,1430,not_reported
+validation,Taubin,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9135249802414781,0.9514851814851815,0.0,1430,not_reported
+validation,Olivares A,raw_uncalibrated,raw_train_direction,1.0,1.0,False,0.5009460116241717,0.5,1.0,1430,not_reported
+validation,Olivares B,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.5332861101465308,0.5,1.0,1430,not_reported
+validation,Olivares C,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.7233912902243251,0.5,1.0,1430,not_reported
+validation,Olivares D,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.7234619171195544,0.5,1.0,1430,not_reported
+test,Algebraic RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.642211905503843,0.4838534815399456,0.0,1448,not_reported
+test,Sampson,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9183011991284868,0.9614021529422082,0.0,1448,not_reported
+test,ODR RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.884679508082191,0.7145496250986583,0.0,1448,not_reported
+test,Radial RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9057111533603461,0.8173753617469087,0.0,1448,not_reported
+test,Median abs residual,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6821058492474986,0.7940096630272735,0.0,1448,not_reported
+test,Robust p90,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6601589931727183,0.7015837389283521,0.0,1448,not_reported
+test,Taubin,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9183011991284868,0.9614021529422082,0.0,1448,not_reported
+test,Olivares A,raw_uncalibrated,raw_train_direction,1.0,1.0,False,0.5012431408006912,0.5,1.0,1448,not_reported
+test,Olivares B,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.5082833221402302,0.5,1.0,1448,not_reported
+test,Olivares C,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.7164077365532776,0.5,1.0,1448,not_reported
+test,Olivares D,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.7168209024102167,0.5,1.0,1448,not_reported
+reserve,Algebraic RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6331888288244428,0.4679181091732532,0.0,1458,not_reported
+reserve,Sampson,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9148768612346354,0.9559250277614475,0.0,1458,not_reported
+reserve,ODR RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.8788213401640927,0.7174614061445338,0.0,1458,not_reported
+reserve,Radial RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9020468534603765,0.8154975559039344,0.0,1458,not_reported
+reserve,Median abs residual,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6803209227856947,0.7840845254425503,0.0,1458,not_reported
+reserve,Robust p90,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6599205733996376,0.7048570285453001,0.0,1458,not_reported
+reserve,Taubin,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9148768612346354,0.9559250277614475,0.0,1458,not_reported
+reserve,Olivares A,raw_uncalibrated,raw_train_direction,1.0,1.0,False,0.49525961095983595,0.5,1.0,1458,not_reported
+reserve,Olivares B,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.5097060779486332,0.5,1.0,1458,not_reported
+reserve,Olivares C,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.7270040331835613,0.5,1.0,1458,not_reported
+reserve,Olivares D,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.7249904675708857,0.5,1.0,1458,not_reported
+ood,Algebraic RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6442025811364677,0.5286538027533287,0.0,1055,not_reported
+ood,Sampson,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.93727327485291,0.9564857443767396,0.0,1055,not_reported
+ood,ODR RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9239670655902128,0.8760960655984351,0.0,1055,not_reported
+ood,Radial RMSE,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.9383337365590119,0.8864975927179719,0.0,1055,not_reported
+ood,Median abs residual,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.5967116697876969,0.6126581659520047,0.0,1055,not_reported
+ood,Robust p90,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.6120119113897284,0.5993694049499736,0.0,1055,not_reported
+ood,Taubin,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.93727327485291,0.9564857443767396,0.0,1055,not_reported
+ood,Olivares A,raw_uncalibrated,raw_train_direction,1.0,1.0,False,0.520856429016723,0.5,1.0,1055,not_reported
+ood,Olivares B,raw_uncalibrated,raw_train_direction,-1.0,-1.0,False,0.49231953309323945,0.5,1.0,1055,not_reported
+ood,Olivares C,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.7153167600634176,0.5,1.0,1055,not_reported
+ood,Olivares D,raw_uncalibrated,raw_train_direction,-1.0,1.0,True,0.6886463580029661,0.5,1.0,1055,not_reported
