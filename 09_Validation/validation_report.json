@@ -4,7 +4,7 @@
     {
       "check": "file_index_exists",
       "passed": true,
-      "detail": "D:\\大挑\\论文初稿\\HAILI_Core12_Complete_Archive_20261127_212026\\FILE_INDEX.csv"
+      "detail": "HAILI_Core12_Complete_Archive_20261127_212026\\FILE_INDEX.csv"
     },
     {
       "check": "sha256_matches_file_index",
@@ -14,7 +14,7 @@
     {
       "check": "raw_data_exists",
       "passed": true,
-      "detail": "D:\\大挑\\论文初稿\\HAILI_Core12_Complete_Archive_20261127_212026\\01_Raw_Data\\extracted\\20261124_102052_a65391"
+      "detail": "HAILI_Core12_Complete_Archive_20261127_212026\\01_Raw_Data\\extracted\\20261124_102052_a65391"
     },
     {
       "check": "id_cases_24000",
@@ -97,5 +97,5 @@
       "detail": "[]"
     }
   ],
-  "root": "D:\\大挑\\论文初稿\\HAILI_Core12_Complete_Archive_20261127_212026"
+  "root": "HAILI_Core12_Complete_Archive_20261127_212026"
 }

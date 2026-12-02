@@ -1344,7 +1344,7 @@ def make_figures(group_rows, feature_rows, val, formal_p, run):
 
 # ------------------------------------------------------------------ 历史对比与审核
 def load_historical():
-    base = Path("d:/大挑/论文初稿/HAILI/HAILI12/results/HAILI_Core12_SPL/20261127_081123_spl")
+    base = ROOT.parent / "results" / "HAILI_Core12_SPL" / "20261127_081123_spl"
     if not base.exists():
         return {}
     out = {}
