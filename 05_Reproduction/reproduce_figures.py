@@ -10,12 +10,12 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "07_Figures/Reproduced"
+OUT = ROOT / "03_Figures/Reproduced"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
 def find(name: str) -> Path:
-    matches = list((ROOT / "06_Experiments").rglob(name))
+    matches = list((ROOT / "02_Experiments").rglob(name))
     if not matches:
         raise FileNotFoundError(name)
     return matches[0]

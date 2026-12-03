@@ -7,9 +7,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "02_Source_Code"
+SRC = ROOT / "01_Source_Code"
 DATA = ROOT / "01_Raw_Data/extracted/20261124_102052_a65391"
-OUT = ROOT / "11_Reproduction/smoke_outputs"
+OUT = ROOT / "05_Reproduction/smoke_outputs"
 
 
 def main() -> None:

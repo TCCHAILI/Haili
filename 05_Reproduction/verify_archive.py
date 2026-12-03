@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "02_Source_Code"))
+sys.path.insert(0, str(ROOT / "01_Source_Code"))
 
 
 def sha256(path: Path) -> str:
@@ -93,12 +93,12 @@ def main() -> None:
                         "T2_paired_statistics.csv", "T3_same_case.csv", "T3_paired_bootstrap.csv",
                         "T4_calibration.csv", "T5_existing_split_comparison.csv",
                         "T6_fitter_stratified.csv", "T6_runtime.json", "FINAL_AUDIT.csv"]
-    found = [f.name for f in (ROOT / "06_Experiments").rglob("*") if f.is_file()]
+    found = [f.name for f in (ROOT / "02_Experiments").rglob("*") if f.is_file()]
     missing = [m for m in required_metrics if m not in found]
     add("key_metrics_present", not missing, missing)
 
     report["status"] = "COMPLETE" if all(c["passed"] for c in report["checks"]) else "INCOMPLETE"
-    (ROOT / "09_Validation/validation_report.json").write_text(
+    (ROOT / "04_Validation/validation_report.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({"status": report["status"], "checks": report["checks"]}, ensure_ascii=False, indent=2))
     if report["status"] != "COMPLETE":

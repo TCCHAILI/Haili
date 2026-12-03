@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "02_Source_Code"))
+sys.path.insert(0, str(ROOT / "01_Source_Code"))
 
 from core12.data import DataArchive
 from core12.features import CORE12_FEATURES, compute_row
@@ -66,7 +66,7 @@ def main() -> None:
         on=["case_id", "fitter"], suffixes=("_new", "_saved"), how="inner")
     diffs = {v: float(np.max(np.abs(merged[f"score_{v}_new"] - merged[f"score_{v}_saved"])))
              for v in ("raw", "sigmoid", "isotonic")}
-    out = Path(args.output_dir) if args.output_dir else (ROOT / "09_Validation/Model_Consistency")
+    out = Path(args.output_dir) if args.output_dir else (ROOT / "04_Validation/Model_Consistency")
     out.mkdir(parents=True, exist_ok=True)
     recomputed.to_csv(out / "recomputed_predictions.csv.gz", index=False)
     (out / "prediction_reproduction.json").write_text(json.dumps({

@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "02_Source_Code"))
+sys.path.insert(0, str(ROOT / "01_Source_Code"))
 from core12.evaluation import ece, metrics
 
 
@@ -47,7 +47,7 @@ def main() -> None:
         out["checks"].append({"check": name, "passed": bool(ok), "detail": str(detail)})
 
     # Formal metrics from predictions
-    t5 = pd.read_csv(next((ROOT / "06_Experiments").rglob("T5_existing_split_comparison.csv")))
+    t5 = pd.read_csv(next((ROOT / "02_Experiments").rglob("T5_existing_split_comparison.csv")))
     split_map = {"VALIDATION": "validation", "TEST": "test", "RESERVE": "reserve", "OOD": "ood"}
     for s, key in split_map.items():
         df = pd.read_csv(ROOT / f"05_Predictions/{s}/predictions.csv.gz")
@@ -60,7 +60,7 @@ def main() -> None:
     # T2 paired Brier deltas
     pdir = ROOT / "05_Predictions/Ablation_Predictions"
     full = pd.read_csv(pdir / "full_validation.csv.gz").set_index("candidate_id").sort_index()
-    stored = pd.read_csv(next((ROOT / "06_Experiments").rglob("T2_paired_statistics.csv")))
+    stored = pd.read_csv(next((ROOT / "02_Experiments").rglob("T2_paired_statistics.csv")))
     groups = ["w/o Residual4", "w/o Geometry2", "w/o Coverage4", "w/o Distance2"]
     y = full.reliable_label.to_numpy(int); g = full.case_id.to_numpy()
     for name in groups:
@@ -83,13 +83,13 @@ def main() -> None:
     common = val.index.intersection(base.index)
     v = val.loc[common]; b = base.loc[common]
     wr = same_case_win_rate(v.reliable_label.to_numpy(int), v.score_formal.to_numpy(float), v.case_id.to_numpy())
-    t3 = pd.read_csv(next((ROOT / "06_Experiments").rglob("T3_same_case.csv")))
+    t3 = pd.read_csv(next((ROOT / "02_Experiments").rglob("T3_same_case.csv")))
     ref = t3[(t3.split.eq("validation")) & (t3.subset.eq("all")) & (t3.method.eq("HAILI-Formal"))]
     ok = len(ref) == 1 and abs(float(ref.win_rate.iloc[0]) - wr) < 1e-9
     add("T3_validation_all_win_rate_match", ok, {"recomputed": wr})
 
     out["status"] = "COMPLETE" if all(c["passed"] for c in out["checks"]) else "INCOMPLETE"
-    (ROOT / "09_Validation/Reproduction_Tests/recomputed_experiments.json").write_text(
+    (ROOT / "04_Validation/Reproduction_Tests/recomputed_experiments.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(out, ensure_ascii=False, indent=2))
     if out["status"] != "COMPLETE":
