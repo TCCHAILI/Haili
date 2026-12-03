@@ -86,7 +86,7 @@ distributed with this repository due to size limits. They are available from the
 
 
 
-\- Method: HAILI-Core12 (12-D diagnostic features: 4 residual consistency,
+\- Method: Haili (internally denoted HAILI-Core12; 12-D diagnostic features: 4 residual consistency,
 
 &#x20; 2 candidate geometry, 4 directional coverage, 2 geometric distance)
 
@@ -94,7 +94,8 @@ distributed with this repository due to size limits. They are available from the
 
 \- Model source: `20261127\_190151\_full`
 
-\- Environment: Python 3.14.0rc3, see `environment.txt`
+\- Table I uses the 750-tree reference model; the Table II ablation uses 200 trees, so its full-feature row differs from Table I.
+- Environment: Python 3.14.0rc3, see `environment.txt`
 
 
 
