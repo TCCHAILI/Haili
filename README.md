@@ -78,7 +78,7 @@ allowing one to judge which fit is trustworthy when the true ellipsoid is unknow
 
 The full 27,000-case dataset (\~0.9 GB) and the trained models are not
 
-distributed with this repository due to size limits.
+distributed with this repository due to size limits. They are available from the corresponding author upon reasonable request.
 
 
 
